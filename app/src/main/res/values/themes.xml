@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.UTSANDROID_2410501021_ZAKIIRAMADHAN" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.UTSANDROID_2410501021_ZAKIIRAMADHAN" parent="Base.Theme.UTSANDROID_2410501021_ZAKIIRAMADHAN" />
+</resources>
